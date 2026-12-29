@@ -10,7 +10,6 @@
   <a href="https://www.youtube.com/channel/UCY5sUDG2S4KenWhIfdhTxSw"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://www.twitch.tv/amgmacht"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch"></a>
   <a href="https://discord.gg/FBGdTjEGgb"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-  <a href="https://DEIN-STORE.tebex.io"><img src="https://img.shields.io/badge/Tebex_Store-1E1E2E?style=for-the-badge&logo=shopify&logoColor=white" alt="Tebex Store"></a>
 </p>
 
 ---
